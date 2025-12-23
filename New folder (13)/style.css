@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#111;
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header nav a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+header nav a:hover{
+    color:#00ffcc;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(to right,#000,#222);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero span{
+    color:#00ffcc;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#00ffcc;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hero button:hover{
+    background:#00ccaa;
+}
+
+/* Sections */
+.section{
+    padding:60px 80px;
+    background:white;
+}
+
+.section h2{
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.section p, .section li{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.dark{
+    background:#222;
+    color:white;
+}
+
+/* Skills */
+.skill{
+    margin-bottom:20px;
+}
+
+.bar{
+    background:#ddd;
+    height:20px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    width:0;
+    background:#00ffcc;
+    transition:2s;
+}
+
+.html{width:90%;}
+.css{width:80%;}
+.js{width:60%;}
+
+/* Form */
+form{
+    max-width:400px;
+}
+
+form input, form textarea{
+    width:100%;
+    margin-bottom:10px;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+form button{
+    width:100%;
+    padding:10px;
+    background:#00ffcc;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .section{
+        padding:40px 20px;
+    }
+
+    header{
+        flex-direction:column;
+    }
+}
